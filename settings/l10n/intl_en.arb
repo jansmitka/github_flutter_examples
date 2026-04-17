@@ -1,0 +1,1450 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Fantarise",
+  "@appTitle": {
+    "description": "Application title"
+  },
+
+  "title": "Fantarise",
+  "@title": {
+    "description": "Generic app title"
+  },
+
+  "or": "or",
+  "@or": {
+    "description": "Conjunction used between two options"
+  },
+
+  "buy": "Buy",
+  "@buy": {
+    "description": "Label of: Buy"
+  },
+  
+  "use": "Use",
+  "@use": {
+    "description": "Label of: Use"
+  },
+
+  "next": "Next",
+  "@next": {
+    "description": "Label of: Next"
+  },
+
+  "select": "Select",
+  "@select": {
+    "description": "Label of: Select"
+  },
+
+  "contains": "Contains",
+  "@contains": {
+    "description": "Label of: contains"
+  },
+
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "Label of: Confirm"
+  },
+
+  "rewards": "Rewards",
+  "@rewards": {
+    "description": "Label of: Rewards"
+  },
+
+  "lastsFor": "Lasts for",
+  "@lastsFor": {
+    "description": "Label of: lastsFor"
+  },
+
+  "equipment": "Equipment",
+  "@equipment": {
+    "description": "Label of: equipment"
+  },
+
+  "turns": "turns",
+  "@turns": {
+    "description": "Label of: turns"
+  },
+
+  "victory": "Victory",
+  "@victory": {
+    "description": "Label of: Victory"
+  },
+
+  "defeat": "Defeat",
+  "@defeat": {
+    "description": "Label of: Defeat"
+  },
+
+  "experience": "Experience",
+  "@experience": {
+    "description": "Label of: Experience"
+  },
+
+  "stamina": "Stamina",
+  "@stamina": {
+    "description": "Label of: Stamina"
+  },
+
+  "creatures": "Creatures",
+  "@creatures": {
+    "description": "Label of: Creatures"
+  },
+
+  "great": "Great",
+  "@great": {
+    "description": "Label of: great"
+  },
+
+  "ok": "Ok",
+  "@ok": {
+    "description": "Ok"
+  },
+
+  "cost": "Cost:",
+  "@cost": {
+    "description": "Label of: cost"
+  },
+
+  "noMissionsTitle": "No available missions",
+  "@noMissionsTitle": {
+    "description": "Label of: noMissionsTitle"
+  },
+
+  "noMissionsDesc": "You can discover new missions by using mission items from your inventory.",
+  "@noMissionsDesc": {
+    "description": "Label of: noMissionsDesc"
+  },
+  "noMissionsBtn": "To inventory",
+  "@noMissionsBtn": {
+    "description": "Label of: noMissionsBtn"
+  },
+
+  "returns": "Returns in: ",
+  "@returns": {
+    "description": "Label of: returns"
+  },
+
+  "currentlyAway": "Currently away",
+  "@currentlyAway": {
+    "description": "Label of: away"
+  },
+
+  "bsAddToCreatureLoadoutAway": "Your loadout is currently away",
+  "@bsAddToCreatureLoadoutAway": {
+    "description": "Label of: loadout away"
+  },
+
+  "search": "Search by name, type, rarity...",
+  "@search": {
+    "description": "Label for a search action or field"
+  },
+
+  "combatPower": "Combat Power",
+  "@combatPower": {
+    "description": "Label for a combat power label"
+  },
+  "accountTraits": "Aw. Traits",
+  "@accountTraits": {
+    "description": "Label for a Account Traits label"
+  },
+  "creatureTraits": "Cw. Traits",
+  "@creatureTraits": {
+    "description": "Label for a Creature Traits label"
+  },
+
+  "errorTitle": "Unexpected error",
+  "@errorTitle": {
+    "description": "Title for an error dialog or message"
+  },
+
+  "successTitle": "Success",
+  "@successTitle": {
+    "description": "Title for a success dialog or message"
+  },
+
+  "errorDesc": "We encountered some unexpected error",
+  "@errorDesc": {
+    "description": "Generic error description shown to the user"
+  },
+
+  "dialogConfirmTitle": "Are you sure?",
+  "@dialogConfirmTitle": {
+    "description": "Title of confirm dialog"
+  },
+
+  "dialogConfirmExtractTrait": "This action can not be undone",
+  "@dialogConfirmExtractTrait": {
+    "description": "message of confirm dialog for Extract Trait"
+  },
+
+  "dialogConfirmOverwritePotion": "This will replace existing potion with this one",
+  "@dialogConfirmOverwritePotion": {
+    "description": "message of confirm dialog for overwriting potion"
+  },
+  "dialogConfirmSelectLoadout": "This will select this loadout",
+  "@dialogConfirmSelectLoadout": {
+    "description": "message of confirm dialog for selecting loadout"
+  },
+
+  "dialogConfirmAbandonCreature": "This action will permanently abandon the creature",
+  "@dialogConfirmAbandonCreature": {
+    "description": "message of confirm dialog for overwriting potion"
+  },
+
+  "dialogConfirmOverwriteEquipment": "This will replace existing equipment with this one",
+  "@dialogConfirmOverwriteEquipment": {
+    "description": "message of confirm dialog for overwriting equipment"
+  },
+
+  "dialogConfirmTeleport": "Do you want to teleport to this place?",
+  "@dialogConfirmTeleport": {
+    "description": "message of confirm dialog for teleporting to node"
+  },
+
+  "errorConfigurationTitle": "Configuration Error",
+  "@errorConfigurationTitle": {
+    "description": "Generic error description shown to the user: configuration"
+  },
+  "errorConfigurationMessage": "There was an error loading the game configuration. Please try again later.",
+  "@errorConfigurationMessage": {
+    "description": "Generic error description shown to the user: configuration"
+  },
+  "errorConfigurationBtnLabel": "Retry",
+  "@errorConfigurationBtnLabel": {
+    "description": "Generic error description shown to the user: configuration"
+  },
+
+  "errorMainUserTitle": "User Data Error",
+  "@errorMainUserTitle": {
+    "description": "Generic error description shown to the user: Main user"
+  },
+  "errorMainUserMessage": "There has been a problem with retrieving user datar",
+  "@errorMainUserMessage": {
+    "description": "Generic error description shown to the user: Main User"
+  },
+  "errorMainUserBtnLabel": "Log out",
+  "@errorMainUserBtnLabel": {
+    "description": "Generic error description shown to the user: Main User"
+  },
+
+  "loadingTitle": "Give us a moment",
+  "@loadingTitle": {
+    "description": "Loading screen title"
+  },
+  "loadingDesc": "We are setting things up for you...",
+  "@loadingDesc": {
+    "description": "Loading screen title"
+  },
+
+  "loadingMessageGameConfig": "Loading game configuration...",
+  "@loadingMessageGameConfig": {
+    "description": "Loading screen message: configuration"
+  },
+  "loadingMessageMainUser": "Loading main user data...",
+  "@loadingMessageMainUser": {
+    "description": "Loading screen message: user data"
+  },
+
+  "signInScreenTitle": "Welcome Back!",
+  "@signInScreenTitle": {
+    "description": "Sign-in screen headline"
+  },
+
+  "signInScreenDesc": "Sign in to you account so you can see the content of you fridge!",
+  "@signInScreenDesc": {
+    "description": "Sign-in screen description text"
+  },
+
+  "signInScreenEmail": "Enter your E-mail",
+  "@signInScreenEmail": {
+    "description": "Placeholder/label for email input on sign-in screen"
+  },
+
+  "signInScreenPassword": "Enter your password",
+  "@signInScreenPassword": {
+    "description": "Placeholder/label for password input on sign-in screen"
+  },
+
+  "signInScreenDontHaveAccount": "Don’t have an account?",
+  "@signInScreenDontHaveAccount": {
+    "description": "Prompt asking if the user has no account yet"
+  },
+
+  "signInScreenSignUp": "Sign up",
+  "@signInScreenSignUp": {
+    "description": "CTA button text to go to sign-up"
+  },
+
+  "signInScreenForgotPassword": "Forgot you password?",
+  "@signInScreenForgotPassword": {
+    "description": "Link text to recover password from sign-in screen"
+  },
+
+  "signInScreenRecoverPassword": "Recover password",
+  "@signInScreenRecoverPassword": {
+    "description": "Button text to begin password recovery"
+  },
+
+  "signInScreenSignIn": "Sign In",
+  "@signInScreenSignIn": {
+    "description": "Primary sign-in button text"
+  },
+
+  "signInScreenSignInGoogle": "Sign In using Google",
+  "@signInScreenSignInGoogle": {
+    "description": "Button text to sign in with Google"
+  },
+
+  "signInScreenErrorValidEmail": "Enter Valid E-mail address",
+  "@signInScreenErrorValidEmail": {
+    "description": "Validation error message for invalid email on sign-in"
+  },
+
+  "signUpScreenTitle": "Hello there!",
+  "@signUpScreenTitle": {
+    "description": "Sign-up screen headline"
+  },
+
+  "signUpScreenDesc": "Create an account to help connect with your family or friends that you share your fridge with!",
+  "@signUpScreenDesc": {
+    "description": "Sign-up screen description text"
+  },
+
+  "signUpScreenEmail": "Enter your E-mail",
+  "@signUpScreenEmail": {
+    "description": "Placeholder/label for email input on sign-up screen"
+  },
+
+  "signUpScreenPassword": "Create password",
+  "@signUpScreenPassword": {
+    "description": "Placeholder/label for password input on sign-up screen"
+  },
+
+  "signUpScreenPasswordRetype": "Re-type password",
+  "@signUpScreenPasswordRetype": {
+    "description": "Placeholder/label for retype password input on sign-up screen"
+  },
+
+  "signUpScreenTos": "Terms of Service",
+  "@signUpScreenTos": {
+    "description": "Text linking to Terms of Service"
+  },
+
+  "signUpScreenPrivacyPolicy": "Privacy Policy",
+  "@signUpScreenPrivacyPolicy": {
+    "description": "Text linking to Privacy Policy"
+  },
+
+  "signUpScreenAgree": "I agree with our ",
+  "@signUpScreenAgree": {
+    "description": "Text preceding links to terms and privacy during sign-up"
+  },
+
+  "signUpScreenAnd": "and ",
+  "@signUpScreenAnd": {
+    "description": "Connector between TOS and Privacy Policy text"
+  },
+
+  "signUpScreenSignUp": "Sign Up",
+  "@signUpScreenSignUp": {
+    "description": "Primary sign-up button text"
+  },
+
+  "signUpScreenSignUpGoogle": "Sign up using Google",
+  "@signUpScreenSignUpGoogle": {
+    "description": "Button text to sign up with Google"
+  },
+
+  "signUpScreenHaveAccount": "Already have an account?",
+  "@signUpScreenHaveAccount": {
+    "description": "Prompt for users who already have an account"
+  },
+
+  "signUpScreenSignIn": "Sign in",
+  "@signUpScreenSignIn": {
+    "description": "Link/CTA to go to sign-in from sign-up"
+  },
+
+  "signUpScreenErrorValidEmail": "Enter Valid E-mail address",
+  "@signUpScreenErrorValidEmail": {
+    "description": "Validation error message for invalid email on sign-up"
+  },
+
+  "signUpScreenErrorNoEmail": "Enter E-mail",
+  "@signUpScreenErrorNoEmail": {
+    "description": "Validation error message for missing email on sign-up"
+  },
+
+  "signUpScreenErrorNoPassword": "Enter Password",
+  "@signUpScreenErrorNoPassword": {
+    "description": "Validation error message for missing password on sign-up"
+  },
+
+  "signUpScreenErrorNoRetype": "Re-type Password",
+  "@signUpScreenErrorNoRetype": {
+    "description": "Validation error message for missing retype password on sign-up"
+  },
+
+  "signUpScreenErrorInvalidPassword": "Password does not meet criteria",
+  "@signUpScreenErrorInvalidPassword": {
+    "description": "Validation error message for weak/invalid password"
+  },
+
+  "signUpScreenErrorPasswordNotMatch": "Passwords does not match",
+  "@signUpScreenErrorPasswordNotMatch": {
+    "description": "Validation error message when passwords do not match"
+  },
+
+  "signUpScreen8Chars": "At least 8 characters",
+  "@signUpScreen8Chars": {
+    "description": "Password requirement hint: minimum length"
+  },
+
+  "signUpScreenCapitalLetter": "At least one capital letter",
+  "@signUpScreenCapitalLetter": {
+    "description": "Password requirement hint: uppercase letter"
+  },
+
+  "signUpScreenNumber": "At least one number",
+  "@signUpScreenNumber": {
+    "description": "Password requirement hint: numeric character"
+  },
+
+  "recoverScreenTitle": "Recover password",
+  "@recoverScreenTitle": {
+    "description": "Password recovery screen title"
+  },
+
+  "recoverScreenDesc": "Don’t worry, we will send you a link where you can reset your password",
+  "@recoverScreenDesc": {
+    "description": "Password recovery screen description text"
+  },
+
+  "recoverScreenEmail": "Enter your E-mail",
+  "@recoverScreenEmail": {
+    "description": "Email input label/placeholder on recovery screen"
+  },
+
+  "recoverScreenContinue": "Recover",
+  "@recoverScreenContinue": {
+    "description": "Primary action button to trigger recovery"
+  },
+
+  "recoverScreenSuccess": "Success",
+  "@recoverScreenSuccess": {
+    "description": "Title/message for successful recovery request"
+  },
+
+  "recoverScreenSuccessDesc": "We have send recovery link to the provided address!",
+  "@recoverScreenSuccessDesc": {
+    "description": "Description for successful recovery request"
+  },
+
+  "userInfoScreenTitle": "Almost there!",
+  "@userInfoScreenTitle": {
+    "description": "User info completion screen title"
+  },
+
+  "userInfoScreenDesc": "Finish setting up you account by choosing your profile picture and telling us who you are!",
+  "@userInfoScreenDesc": {
+    "description": "User info completion screen description"
+  },
+
+  "userInfoScreenChoose": "Choose",
+  "@userInfoScreenChoose": {
+    "description": "Button text to choose a profile picture"
+  },
+
+  "userInfoScreenFirstname": "Firstname",
+  "@userInfoScreenFirstname": {
+    "description": "Label for first name field"
+  },
+
+  "userInfoScreenLastname": "Lastname",
+  "@userInfoScreenLastname": {
+    "description": "Label for last name field"
+  },
+
+  "userInfoScreenErrorNoFirstname": "Enter your firstname",
+  "@userInfoScreenErrorNoFirstname": {
+    "description": "Validation error for missing first name"
+  },
+
+  "userInfoScreenErrorNoLastname": "Enter your lastname",
+  "@userInfoScreenErrorNoLastname": {
+    "description": "Validation error for missing last name"
+  },
+
+  "userInfoScreenContinue": "Continue",
+  "@userInfoScreenContinue": {
+    "description": "Button to proceed from user info screen"
+  },
+
+  "mainScreenHomeScreen": "Home",
+  "@mainScreenHomeScreen": {
+    "description": "Bottom nav/tab label: Home"
+  },
+
+  "mainScreenCollectionScreen": "Collection",
+  "@mainScreenCollectionScreen": {
+    "description": "Bottom nav/tab label: Collection"
+  },
+
+  "mainScreenLoadoutScreen": "Loadout",
+  "@mainScreenLoadoutScreen": {
+    "description": "Bottom nav/tab label: Loadout"
+  },
+
+  "mainScreenInventoryScreen": "Inventory",
+  "@mainScreenInventoryScreen": {
+    "description": "Bottom nav/tab label: Inventory"
+  },
+
+  "mainScreenMarketScreen": "Market",
+  "@mainScreenMarketScreen": {
+    "description": "Bottom nav/tab label: Market"
+  },
+
+  "mainScreenProfileScreen": "Profile",
+  "@mainScreenProfileScreen": {
+    "description": "Bottom nav/tab label: Profile"
+  },
+
+  "homeScreenTopBarChestNow": "now",
+  "@homeScreenTopBarChestNow": {
+    "description": "Label indicating the chest is available now"
+  },
+
+  "inventoryScreenTitle": "Inventory",
+  "@inventoryScreenTitle": {
+    "description": "Inventory screen title"
+  },
+
+  "inventoryScreenSortTitle": "Change inventory sorting",
+  "@inventoryScreenSortTitle": {
+    "description": "Title for a dialog or section to change sorting"
+  },
+
+  "inventoryScreenItemActionBtnOpen": "Open",
+  "@inventoryScreenItemActionBtnOpen": {
+    "description": "Button to open an item from inventory"
+  },
+
+  "craftingScreenTitle": "Crafting",
+  "@craftingScreenTitle": {
+    "description": "Crafting screen title"
+  },
+
+  "openChestScreenTitle": "Open chest",
+  "@openChestScreenTitle": {
+    "description": "Open chest screen title"
+  },
+
+  "openChestScreenError": "Chest item not found",
+  "@openChestScreenError": {
+    "description": "Error shown when the chest item doesn't exist"
+  },
+
+  "openChestScreenActionBtnOpen": "Open",
+  "@openChestScreenActionBtnOpen": {
+    "description": "Primary action to open the chest"
+  },
+  "openEggScreenTitle": "Hatch Egg",
+  "@openEggScreenTitle": {
+    "description": "Hatch Egg screen title"
+  },
+
+  "openEggScreenActionBtnOpen": "Hatch",
+  "@openEggScreenActionBtnOpen": {
+    "description": "Primary action to hatch the egg"
+  },
+
+  "openChestScreenActionBtnOpenAnother": "Open another",
+  "@openChestScreenActionBtnOpenAnother": {
+    "description": "Action to open another chest"
+  },
+
+  "openChestScreenActionBtnOpenMultiple": "Open all ({amount})",
+  "@openChestScreenActionBtnOpenMultiple": {
+    "description": "Button that opens multiple chests showing how many will be opened",
+    "placeholders": {
+      "amount": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+
+  "openChestScreenActionBtnBack": "Go Back",
+  "@openChestScreenActionBtnBack": {
+    "description": "Navigation/action to go back from open chest screen"
+  },
+
+  "missionsScreenRewards": "Rewards",
+  "@missionsScreenRewards": {
+    "description": "label for: Rewards"
+  },
+
+  "collectionScreenTitle": "Collection",
+  "@collectionScreenTitle": {
+    "description": "Collection screen title"
+  },
+
+  "collectionScreenSortTitle": "Change collection sorting",
+  "@collectionScreenSortTitle": {
+    "description": "Title for a dialog or section to change sorting"
+  },
+
+  "missionsScreenTitle": "Discovered Missions",
+  "@missionsScreenTitle": {
+    "description": "Missions screen title"
+  },
+
+  "loadoutScreenTitle": "Loadout",
+  "@loadoutScreenTitle": {
+    "description": "Loadout screen title"
+  },
+
+  "loadoutScreenSortTitle": "Change louadout sorting",
+  "@loadoutScreenSortTitle": {
+    "description": "Title for a dialog or section to change sorting"
+  },
+
+  "albumScreenTitle": "Album",
+  "@albumScreenTitle": {
+    "description": "Album screen title"
+  },
+
+  "battleResultScreenYouGet": "You also get",
+  "@battleResultScreenYouGet": {
+    "description": "label for: BattleResultScreenYouGet"
+  },
+  "battleResultScreenVictoryDesc": "Time to embark on a new adventure!",
+  "@battleResultScreenVictoryDesc": {
+    "description": "label for: battleResultScreenVictoryDesc"
+  },
+  "battleResultScreenDefeatDesc": "No worries, you will get it next time!",
+  "@battleResultScreenDefeatDesc": {
+    "description": "label for: battleResultScreenDefeatDesc"
+  },
+
+  "rarityCommon": "Common",
+  "@rarityCommon": {
+    "description": "Represents the rarity of item/creature: Common"
+  },
+  "rarityRare": "Rare",
+  "@rarityRare": {
+    "description": "Represents the rarity of item/creature: Rare"
+  },
+  "rarityEpic": "Epic",
+  "@rarityEpic": {
+    "description": "Represents the rarity of item/creature: Epic"
+  },
+  "rarityLegendary": "Legendary",
+  "@rarityLegendary": {
+    "description": "Represents the rarity of item/creature: Legendary"
+  },
+  "rarityMythical": "Mythical",
+  "@rarityMythical": {
+    "description": "Represents the rarity of item/creature: Mythical"
+  },
+  "raritySecret": "Secret",
+  "@raritySecret": {
+    "description": "Represents the rarity of item/creature: Secret"
+  },
+
+  "traitSmall": "Slightly decreases this creature's attack and defense by 10%.",
+  "@traitSmall": {
+    "description": "Trait description for CreatureTrait.small"
+  },
+
+  "traitBig": "Slightly increases this creature's attack and defense by 10%.",
+  "@traitBig": {
+    "description": "Trait description for CreatureTrait.big"
+  },
+
+  "traitGentle": "Decreases this creature's attack by 10%.",
+  "@traitGentle": {
+    "description": "Trait description for CreatureTrait.gentle"
+  },
+
+  "traitFierce": "Increases this creature's attack by 10%.",
+  "@traitFierce": {
+    "description": "Trait description for CreatureTrait.fierce"
+  },
+
+  "traitSlow": "Reduces this creature's speed by 15%.",
+  "@traitSlow": {
+    "description": "Trait description for CreatureTrait.slow"
+  },
+
+  "traitFast": "Increases this creature's speed by 15%.",
+  "@traitFast": {
+    "description": "Trait description for CreatureTrait.fast"
+  },
+
+  "traitTiny": "Greatly reduces this creature's attack and defense by 20%.",
+  "@traitTiny": {
+    "description": "Trait description for CreatureTrait.tiny"
+  },
+
+  "traitHuge": "Greatly increases this creature's attack and defense by 20%.",
+  "@traitHuge": {
+    "description": "Trait description for CreatureTrait.huge"
+  },
+
+  "traitSleepy": "Significantly reduces this creature's speed by 25%.",
+  "@traitSleepy": {
+    "description": "Trait description for CreatureTrait.sleepy"
+  },
+
+  "traitEnergetic": "Significantly increases this creature's speed by 25%.",
+  "@traitEnergetic": {
+    "description": "Trait description for CreatureTrait.energetic"
+  },
+
+  "traitWise": "Increases experience gained by this creature by 10%.",
+  "@traitWise": {
+    "description": "Trait description for CreatureTrait.wise"
+  },
+
+  "traitStubborn": "Reduces experience gained by this creature by 10%.",
+  "@traitStubborn": {
+    "description": "Trait description for CreatureTrait.stubborn"
+  },
+
+  "traitPrimal": "Grants this creature 1 additional potion slot.",
+  "@traitPrimal": {
+    "description": "Trait description for CreatureTrait.primal"
+  },
+
+  "traitColossal": "Increases all creatures' attack and defense by 5%.",
+  "@traitColossal": {
+    "description": "Trait description for CreatureTrait.colossal"
+  },
+
+  "traitRoaring": "Increases all creatures' speed by 5%.",
+  "@traitRoaring": {
+    "description": "Trait description for CreatureTrait.roaring"
+  },
+
+  "traitCrafty": "Increases crafting success chance by 10%.",
+  "@traitCrafty": {
+    "description": "Trait description for CreatureTrait.crafty"
+  },
+
+  "traitCurious": "Reduces missions time by 10%.",
+  "@traitCurious": {
+    "description": "Trait description for CreatureTrait.curious"
+  },
+
+  "traitNoble": "Increases emberstone drops by 10%.",
+  "@traitNoble": {
+    "description": "Trait description for CreatureTrait.noble"
+  },
+
+  "traitBlessed": "Increases materials gained by 25%.",
+  "@traitBlessed": {
+    "description": "Trait description for CreatureTrait.blessed"
+  },
+
+  "traitMajestic": "Reduces energy drain by 20%.",
+  "@traitMajestic": {
+    "description": "Trait description for CreatureTrait.majestic"
+  },
+
+  "traitAncient": "Increases fight success chance by 1%.",
+  "@traitAncient": {
+    "description": "Trait description for CreatureTrait.ancient"
+  },
+
+  "traitCosmic": "Greatly increases this creature's attack and defense by 10%.",
+  "@traitCosmic": {
+    "description": "Trait description for CreatureTrait.cosmic"
+  },
+
+  "traitTraveler": "Greatly increases this creature's speed by 10%.",
+  "@traitTraveler": {
+    "description": "Trait description for CreatureTrait.traveler"
+  },
+
+  "traitEthereal": "Increases experience gained by this creature by 10%.",
+  "@traitEthereal": {
+    "description": "Trait description for CreatureTrait.ethereal"
+  },
+
+  "traitGolden": "Increases amount of emberstone drops by 20%.",
+  "@traitGolden": {
+    "description": "Trait description for CreatureTrait.golden"
+  },
+
+  "traitCreator": "Increases materials gained by 50%.",
+  "@traitCreator": {
+    "description": "Trait description for CreatureTrait.creator"
+  },
+
+  "traitLucky": "Slightly increases the chance for better chests and eggs by 1%.",
+  "@traitLucky": {
+    "description": "Trait description for CreatureTrait.lucky"
+  },
+
+  "traitWorldborn": "Reduces missions time by 20%.",
+  "@traitWorldborn": {
+    "description": "Trait description for CreatureTrait.worldborn"
+  },
+
+  "traitDivine": "Increases fight success chance by 3%.",
+  "@traitDivine": {
+    "description": "Trait description for CreatureTrait.divine"
+  },
+
+  "traitInfinite": "Greatly increases fight success chance by 6%.",
+  "@traitInfinite": {
+    "description": "Trait description for CreatureTrait.infinite"
+  },
+
+  "traitBeyonder": "Increases the chance for better drops from chests and eggs by 2%.",
+  "@traitBeyonder": {
+    "description": "Trait description for CreatureTrait.beyonder"
+  },
+
+  "traitInfoText": "Note: Each creature can only have one of each traits, and account-wide traits does not stack",
+  "@traitInfoText": {
+    "description": "Trait detail bottom sheet info text"
+  },
+
+  "battleBasicAttack": "Basic Attack",
+  "@battleBasicAttack": {
+    "description": "Translation for Basic attack in battle"
+  },
+
+  "battleSwap": "Swap",
+  "@battleSwap": {
+    "description": "Translation for Swap in battle"
+  },
+
+  "battleStartBattle": "Start Battle",
+  "@battleStartBattle": {
+    "description": "Translation for Start Battle in battle"
+  },
+
+  "battleSwapTitle": "Choose a creature to swap",
+  "@battleSwapTitle": {
+    "description": "Translation for creature swap title"
+  },
+
+  "bsChooseIncubatorTitle": "Choose incubator",
+  "bsAddPotionToCreatureTitle": "Choose creature",
+  "bsAddPotionToCreatureNote": "Note: Each creature can only have one piece of equipment and potion active and they can not be removed once applied",
+  "bsTraitDetail": "Traits",
+  "bsLoadoutStats": "Loadout Stats",
+  "bsCreatureStyles": "Creature styles",
+  "bsCreatureStylesDesc": "Creature style provides boost agains other specific style as shown on the image",
+  "bsCreatureStylesBoost": "boost",
+
+  "bsSelectLoadout": "Select Loadout",
+  "bsTraitExtraction": "Extract Trait",
+  "bsTraitIntegration": "Integrate Trait",
+
+
+  "missionNameLanternErrand": "Lantern Errand",
+  "missionNameVillageWatch": "Village Watch",
+  "missionNameHerbGathering": "Herb Gathering",
+  "missionNameCreekPatrol": "Creek Patrol",
+  "missionNameLooseHorses": "Loose Horses",
+  "missionNameBrokenCart": "Broken Cart",
+  "missionNameQuietEscort": "Quiet Escort",
+  "missionNameMissingTools": "Missing Tools",
+  "missionNameCreakyBridge": "Creaky Bridge",
+  "missionNameLanternDelivery": "Lantern Delivery",
+  "missionNameMarketPatrol": "Market Patrol",
+  "missionNameFallenBranches": "Fallen Branches",
+  "missionNameWanderingDog": "Wandering Dog",
+  "missionNameRainyRoad": "Rainy Road",
+  "missionNameCandleRun": "Candle Run",
+  "missionNameDustyLedger": "Dusty Ledger",
+  "missionNameLostScarf": "Lost Scarf",
+  "missionNameFadedMap": "Faded Map",
+  "missionNameWaywardMail": "Wayward Mail",
+  "missionNameEveningSweep": "Evening Sweep",
+
+  "missionNameSapphireTrail": "Sapphire Trail",
+  "missionNameEmberEscort": "Ember Escort",
+  "missionNameStormRunner": "Storm Runner",
+  "missionNameHiddenCache": "Hidden Cache",
+  "missionNameFrostfirePath": "Frostfire Path",
+  "missionNameMoonlitHunt": "Moonlit Hunt",
+  "missionNameGleamingRelic": "Gleaming Relic",
+  "missionNameWhisperingVale": "Whispering Vale",
+  "missionNameStarOrchard": "Star Orchard",
+  "missionNameSkywardRelay": "Skyward Relay",
+  "missionNameAmberCourier": "Amber Courier",
+  "missionNameRiverbladeErrand": "Riverblade Errand",
+  "missionNameSilverDrums": "Silver Drums",
+  "missionNameTwilightRelay": "Twilight Relay",
+  "missionNameGlimmeringDrift": "Glimmering Drift",
+  "missionNameAzureOutpost": "Azure Outpost",
+  "missionNameWildheartEscort": "Wildheart Escort",
+  "missionNameCrystalGrove": "Crystal Grove",
+  "missionNameFalconRelay": "Falcon Relay",
+  "missionNameThornLantern": "Thorn Lantern",
+
+  "missionNameDragonwakePatrol": "Dragonwake Patrol",
+  "missionNameArcaneSiege": "Arcane Siege",
+  "missionNameObsidianWhisper": "Obsidian Whisper",
+  "missionNameThunderCitadel": "Thunder Citadel",
+  "missionNameEmberCrownRun": "Ember Crown Run",
+  "missionNameRadiantVanguard": "Radiant Vanguard",
+  "missionNameEclipseCaravan": "Eclipse Caravan",
+  "missionNameStarlitDescent": "Starlit Descent",
+  "missionNameTempestAccord": "Tempest Accord",
+  "missionNamePhantomBastion": "Phantom Bastion",
+  "missionNameWyrmBounty": "Wyrm Bounty",
+  "missionNameMoonforgeMarch": "Moonforge March",
+  "missionNameRiftbornRescue": "Riftborn Rescue",
+  "missionNameCelestialRelay": "Celestial Relay",
+  "missionNameVeilbreakerRaid": "Veilbreaker Raid",
+  "missionNameIronAurora": "Iron Aurora",
+  "missionNameRunicVanguard": "Runic Vanguard",
+  "missionNameHowlingSummit": "Howling Summit",
+  "missionNameCrownedTempest": "Crowned Tempest",
+  "missionNameShatteredOath": "Shattered Oath",
+
+  "missionNameCrownOfEmbers": "Crown of Embers",
+  "missionNamePhoenixVanguard": "Phoenix Vanguard",
+  "missionNameSunforgedCovenant": "Sunforged Covenant",
+  "missionNameLeviathanWake": "Leviathan Wake",
+  "missionNameRoyalSkyfall": "Royal Skyfall",
+  "missionNameDragonstarTreaty": "Dragonstar Treaty",
+  "missionNameTitanfallMarch": "Titanfall March",
+  "missionNameKinglessThrone": "Kingless Throne",
+  "missionNameStormkingRite": "Stormking Rite",
+  "missionNameAegisAscension": "Aegis Ascension",
+  "missionNameGoldenCataclysm": "Golden Cataclysm",
+  "missionNameSovereignHunt": "Sovereign Hunt",
+  "missionNameRadiantDominion": "Radiant Dominion",
+  "missionNameThunderspirePact": "Thunderspire Pact",
+  "missionNameMonarchGambit": "Monarch Gambit",
+  "missionNameEternalBulwark": "Eternal Bulwark",
+  "missionNameLuminousCrusade": "Luminous Crusade",
+  "missionNameDawnforgedCharge": "Dawnforged Charge",
+  "missionNameWarcryEternal": "Warcry Eternal",
+  "missionNameSkybreakerLegacy": "Skybreaker Legacy",
+
+  "missionNameVoidheartOath": "Voidheart Oath",
+  "missionNameStarfallOracle": "Starfall Oracle",
+  "missionNameWorldsongEcho": "Worldsong Echo",
+  "missionNameCelestineRequiem": "Celestine Requiem",
+  "missionNamePrimordialRoar": "Primordial Roar",
+  "missionNameSeraphimDescent": "Seraphim Descent",
+  "missionNameEmpyreanHunt": "Empyrean Hunt",
+  "missionNameRealityFracture": "Reality Fracture",
+  "missionNameInfiniteBloom": "Infinite Bloom",
+  "missionNameAstralSovereign": "Astral Sovereign",
+  "missionNameElderSigil": "Elder Sigil",
+  "missionNameNetherCrown": "Nether Crown",
+  "missionNameChronoBloom": "Chrono Bloom",
+  "missionNameDawnOfTitans": "Dawn of Titans",
+  "missionNameEtherforgePilgrimage": "Etherforge Pilgrimage",
+  "missionNameCosmicLeviathan": "Cosmic Leviathan",
+  "missionNameSpiralDawn": "Spiral Dawn",
+  "missionNameDreamingNexus": "Dreaming Nexus",
+  "missionNameEternumTide": "Eternum Tide",
+  "missionNameAncestorCall": "Ancestor Call",
+
+  "missionNameQuietApocalypse": "Quiet Apocalypse",
+  "missionNameBlackVault": "Black Vault",
+  "missionNameForbiddenAsterism": "Forbidden Asterism",
+  "missionNameHiddenSixthSun": "Hidden Sixth Sun",
+  "missionNameRedactedProphecy": "Redacted Prophecy",
+  "missionNameSilentEclipse": "Silent Eclipse",
+  "missionNameCipherChoir": "Cipher Choir",
+  "missionNameVaultOfNone": "Vault of None",
+  "missionNameNullCrown": "Null Crown",
+  "missionNameGhostAlgorithm": "Ghost Algorithm",
+  "missionNameLastArchive": "Last Archive",
+  "missionNameParadoxGarden": "Paradox Garden",
+  "missionNameShroudedKeystone": "Shrouded Keystone",
+  "missionNameEmptyThrone": "Empty Throne",
+  "missionNameSecretChord": "Secret Chord",
+  "missionNameWhisperedZero": "Whispered Zero",
+  "missionNameObscuraPact": "Obscura Pact",
+  "missionNameUnknownVector": "Unknown Vector",
+  "missionNamePaleLattice": "Pale Lattice",
+  "missionNameVeiledGenesis": "Veiled Genesis",
+
+  "missionObjScoutPerimeter": "Scout the perimeter",
+  "missionObjRetrieveSupplies": "Retrieve the supplies",
+  "missionObjCalmBeast": "Calm the beast",
+  "missionObjEscortCaravan": "Escort the caravan",
+  "missionObjRecoverRelic": "Recover the relic",
+  "missionObjRepairDefenses": "Repair the defenses",
+  "missionObjDeliverMessage": "Deliver the message",
+  "missionObjCleanseShrine": "Cleanse the shrine",
+  "missionObjExtinguishFires": "Extinguish the fires",
+  "missionObjGatherHerbs": "Gather rare herbs",
+  "missionObjInvestigateRuins": "Investigate the ruins",
+  "missionObjSecurePassage": "Secure the passage",
+  "missionObjRescueSurvivor": "Rescue the survivor",
+  "missionObjTrackFootprints": "Track the footprints",
+  "missionObjDefuseTrap": "Defuse the trap",
+  "missionObjReinforceGate": "Reinforce the gate",
+  "missionObjSilenceLookout": "Silence the lookout",
+  "missionObjSabotageForge": "Sabotage the forge",
+  "missionObjSealRift": "Seal the rift",
+  "missionObjMapCaverns": "Map the caverns",
+  "missionObjHarvestCrystals": "Harvest crystals",
+  "missionObjStabilizeWard": "Stabilize the ward",
+  "missionObjRallyVillagers": "Rally the villagers",
+  "missionObjHuntAlpha": "Hunt the alpha",
+  "missionObjCaptureOutlaw": "Capture the outlaw",
+  "missionObjGuardRitual": "Guard the ritual",
+  "missionObjPurgeCorruption": "Purge the corruption",
+  "missionObjCollectSpecimens": "Collect specimens",
+  "missionObjNegotiateTruce": "Negotiate a truce",
+  "missionObjTestPrototype": "Test the prototype",
+  "missionObjFortifyWalls": "Fortify the walls",
+  "missionObjSetAmbush": "Set an ambush",
+  "missionObjBrewRemedy": "Brew a remedy",
+  "missionObjTrainMilitia": "Train the militia",
+  "missionObjDispelHex": "Dispel the hex",
+  "missionObjDecodeRunes": "Decode the runes",
+  "missionObjCleanseWell": "Cleanse the well",
+  "missionObjProtectArtifact": "Protect the artifact",
+  "missionObjChaseSmugglers": "Chase the smugglers",
+  "missionObjBindSpirit": "Bind the spirit",
+  "missionObjShieldConvoy": "Shield the convoy",
+  "missionObjPatrolRamparts": "Patrol the ramparts",
+  "missionObjSilenceBells": "Silence the bells",
+  "missionObjCageBeasts": "Cage the beasts",
+  "missionObjEscortScholars": "Escort the scholars",
+  "missionObjClearDebris": "Clear the debris",
+  "missionObjRetrieveBlueprints": "Retrieve the blueprints",
+  "missionObjChartStorm": "Chart the storm",
+  "missionObjAnchorLeyline": "Anchor the leyline",
+  "missionObjSalvageCargo": "Salvage the cargo",
+  "missionObjSecureSummit": "Secure the summit",
+  "missionObjPurgeSpores": "Purge the spores",
+  "missionObjHuntShadows": "Hunt the shadows",
+  "missionObjBolsterMorale": "Bolster morale",
+  "missionObjRechargeWards": "Recharge the wards",
+  "missionObjDismantleTotems": "Dismantle the totems",
+  "missionObjEscortRefugees": "Escort the refugees",
+  "missionObjScoutSky": "Scout the sky",
+  "missionObjPlugFissure": "Plug the fissure",
+  "missionObjDismantleBeacon": "Dismantle the beacon",
+  "missionObjRebuildShrine": "Rebuild the shrine",
+  "missionObjCalmCrowd": "Calm the crowd",
+  "missionObjMarkTargets": "Mark the targets",
+  "missionObjCollectEssence": "Collect essence",
+  "missionObjQuenchForges": "Quench the forges",
+  "missionObjFortifyCamp": "Fortify the camp",
+  "missionObjTraceLeylines": "Trace the leylines",
+  "missionObjCalibrateRunes": "Calibrate the runes",
+  "missionObjGuardArchives": "Guard the archives",
+  "missionObjDocumentFindings": "Document the findings",
+  "missionObjCraftFocus": "Craft a focus",
+  "missionObjRefineOre": "Refine the ore",
+  "missionObjStealPlans": "Steal the plans",
+  "missionObjPlantDecoys": "Plant decoys",
+
+  "itemEffectsDescriberLabelDuration": "Duration",
+  "@itemEffectsDescriberLabelDuration": {
+    "description": "Label for item effect duration"
+  },
+
+  "itemEffectsDescriberTitleEquipmentStats": "Equiupment Stats",
+  "@itemEffectsDescriberTitleEquipmentStats": {
+    "description": "Title for item effect stats section"
+  },
+
+  "creatureDetailedContainerLabelLevelAbbr": "Lv.",
+  "@creatureDetailedContainerLabelLevelAbbr": {
+    "description": "Label for creature level abbreviation"
+  },
+
+  "animatedExpBarLabelPlus": "+ ",
+  "@animatedExpBarLabelPlus": {
+    "description": "Label for exp bar bonus prefix"
+  },
+
+  "animatedExpBarLabelLevelSuffix": " Lv.",
+  "@animatedExpBarLabelLevelSuffix": {
+    "description": "Label for exp bar level suffix"
+  },
+
+  "craftingDetailScreenTitleItemsNeeded": "Items needed",
+  "@craftingDetailScreenTitleItemsNeeded": {
+    "description": "Title for required items section"
+  },
+
+  "craftingDetailScreenLabelSuccessChance": "Success Chance",
+  "@craftingDetailScreenLabelSuccessChance": {
+    "description": "Label for success chance"
+  },
+
+  "craftingScreenDescriptionNoBlueprints": "no blueprints learned yet",
+  "@craftingScreenDescriptionNoBlueprints": {
+    "description": "Description for empty blueprints state"
+  },
+
+  "openEggScreenLabelPlus": "+",
+  "@openEggScreenLabelPlus": {
+    "description": "Label for active enhancer bonus prefix"
+  },
+
+  "itemActionBtnsDescriptionAlreadyLearnedBlueprint": "You already learned this blueprint",
+  "@itemActionBtnsDescriptionAlreadyLearnedBlueprint": {
+    "description": "Description for already learned blueprint"
+  },
+
+  "itemActionBtnsDescriptionNoAvailableEggs": "No available eggs",
+  "@itemActionBtnsDescriptionNoAvailableEggs": {
+    "description": "Description for no available eggs"
+  },
+
+  "edgeDetailContainerLabelLocked": "Locked",
+  "@edgeDetailContainerLabelLocked": {
+    "description": "Label for locked edge state"
+  },
+
+  "nodeDetailContainerDescriptionCurrentlyTraveling": "Currently Traveling",
+  "@nodeDetailContainerDescriptionCurrentlyTraveling": {
+    "description": "Description for traveling state"
+  },
+
+  "travelingContainerLabelArrivesIn": "Arrives in",
+  "@travelingContainerLabelArrivesIn": {
+    "description": "Label for arrival time"
+  },
+
+  "userMapDetailContainerLabelSpeed": "Speed",
+  "@userMapDetailContainerLabelSpeed": {
+    "description": "Label for speed in map detail"
+  },
+
+  "userMapDetailContainerLabelLoadout": "Loadout",
+  "@userMapDetailContainerLabelLoadout": {
+    "description": "Label for loadout in map detail"
+  },
+
+  "collectionCreatureDetailLabelLevelAbbr": "Lv. ",
+  "@collectionCreatureDetailLabelLevelAbbr": {
+    "description": "Label for creature level abbreviation"
+  },
+
+  "creatureExpBarLabelSeparator": " / ",
+  "@creatureExpBarLabelSeparator": {
+    "description": "Label for experience separator"
+  },
+
+  "progressiveBattleScreenLabelCosts": "costs:",
+  "@progressiveBattleScreenLabelCosts": {
+    "description": "Label for battle costs"
+  },
+
+  "progressiveBattleScreenLabelStamina": "stamina:",
+  "@progressiveBattleScreenLabelStamina": {
+    "description": "Label for stamina cost"
+  },
+
+  "battleOverviewContainerLabelLevel": "Level",
+  "@battleOverviewContainerLabelLevel": {
+    "description": "Label for battle level"
+  },
+
+  "battleOverviewContainerLabelCombatPowerAbbr": "Cp.",
+  "@battleOverviewContainerLabelCombatPowerAbbr": {
+    "description": "Label for combat power abbreviation"
+  },
+
+  "battleOverviewContainerTitleRewards": "Rewards",
+  "@battleOverviewContainerTitleRewards": {
+    "description": "Title for rewards section"
+  },
+
+  "battleOverviewContainerLabelExp": "Exp: ",
+  "@battleOverviewContainerLabelExp": {
+    "description": "Label for experience reward"
+  },
+
+  "battleOverviewContainerDescriptionAlsoGet": "You will also get:",
+  "@battleOverviewContainerDescriptionAlsoGet": {
+    "description": "Description for additional rewards"
+  },
+
+  "missionDetailScreenDescriptionInvestigated": "You have investigated this mission",
+  "@missionDetailScreenDescriptionInvestigated": {
+    "description": "Description for investigated mission"
+  },
+
+  "missionDetailScreenDescriptionInvestigating": "You are currently investigating this mission",
+  "@missionDetailScreenDescriptionInvestigating": {
+    "description": "Description for ongoing mission"
+  },
+
+  "missionDetailScreenTitleObjectives": "Objectives",
+  "@missionDetailScreenTitleObjectives": {
+    "description": "Title for objectives section"
+  },
+
+  "missionDetailScreenLabelExperience": "Experience",
+  "@missionDetailScreenLabelExperience": {
+    "description": "Label for mission experience reward"
+  },
+
+  "missionDetailScreenLabelEmberstone": "Emberstone",
+  "@missionDetailScreenLabelEmberstone": {
+    "description": "Label for mission emberstone reward"
+  },
+
+  "missionDetailScreenDescriptionAlsoGet": "You will also get!",
+  "@missionDetailScreenDescriptionAlsoGet": {
+    "description": "Description for additional mission rewards"
+  },
+
+  "userLoadoutSectionLabelCombatPowerAbbr": "Cp.",
+  "@userLoadoutSectionLabelCombatPowerAbbr": {
+    "description": "Label for loadout combat power abbreviation"
+  },
+
+  "missionObjectiveContainerLabelCombatPowerAbbr": "Cp. ",
+  "@missionObjectiveContainerLabelCombatPowerAbbr": {
+    "description": "Label for objective combat power abbreviation"
+  },
+
+  "missionResultMiddleContainerLabelPercentSuffix": " %",
+  "@missionResultMiddleContainerLabelPercentSuffix": {
+    "description": "Label for success rate percent suffix"
+  },
+
+  "missionContainerLabelCombatPowerAbbr": "Cp.",
+  "@missionContainerLabelCombatPowerAbbr": {
+    "description": "Label for mission combat power abbreviation"
+  },
+
+  "missionInfoContainerLabelDuration": "Duration",
+  "@missionInfoContainerLabelDuration": {
+    "description": "Label for mission duration"
+  },
+
+  "missionInfoContainerLabelStamina": "Stamina",
+  "@missionInfoContainerLabelStamina": {
+    "description": "Label for mission stamina"
+  },
+
+  "missionInfoContainerLabelValidFor": "Valid for",
+  "@missionInfoContainerLabelValidFor": {
+    "description": "Label for mission validity duration"
+  },
+
+  "missionInfoContainerLabelCombatPowerAbbr": "Cp",
+  "@missionInfoContainerLabelCombatPowerAbbr": {
+    "description": "Label for mission combat power abbreviation"
+  },
+
+  "activeEnhancersContainerLabelPlus": "+",
+  "@activeEnhancersContainerLabelPlus": {
+    "description": "Label for active enhancer bonus prefix"
+  },
+
+  "creatureStylesBsLabelBoostPercent": "5 %",
+  "@creatureStylesBsLabelBoostPercent": {
+    "description": "Label for creature styles boost percent"
+  },
+
+  "traitDetailBsLabelAppliesTo": "applies to",
+  "@traitDetailBsLabelAppliesTo": {
+    "description": "Label for trait scope"
+  },
+
+  "loadoutStatsBsLabelPlus": "+",
+  "@loadoutStatsBsLabelPlus": {
+    "description": "Label for loadout stat bonus prefix"
+  },
+
+  "loadoutStatsBsLabelCombatPowerAbbr": "Cp.",
+  "@loadoutStatsBsLabelCombatPowerAbbr": {
+    "description": "Label for loadout combat power abbreviation"
+  },
+
+  "selectLoadoutBsTitleRenameLoadout": "Rename loadout",
+  "@selectLoadoutBsTitleRenameLoadout": {
+    "description": "Title for rename loadout dialog"
+  },
+
+  "selectLoadoutBsLabelSave": "Save",
+  "@selectLoadoutBsLabelSave": {
+    "description": "Label for save action"
+  },
+
+  "selectLoadoutBsLabelCombatPowerAbbr": "Cp.",
+  "@selectLoadoutBsLabelCombatPowerAbbr": {
+    "description": "Label for loadout combat power abbreviation"
+  },
+
+  "selectLoadoutBsLabelLocked": "Locked",
+  "@selectLoadoutBsLabelLocked": {
+    "description": "Label for locked loadout slot"
+  },
+
+  "selectLoadoutBsDescriptionBuyAdditionalSlot": "Buy additional Loadout slot:",
+  "@selectLoadoutBsDescriptionBuyAdditionalSlot": {
+    "description": "Description for buying an additional loadout slot"
+  },
+
+  "homeScreenTitleActiveTraits": "Active Traits",
+  "@homeScreenTitleActiveTraits": {
+    "description": "Title for active traits section"
+  },
+
+  "homeScreenDescriptionNoActiveTraits": "No active traits",
+  "@homeScreenDescriptionNoActiveTraits": {
+    "description": "Description for no active traits"
+  },
+
+  "hatchingEggsSectionTitlePlayersHatchingEggs": "Player's hatching eggs",
+  "@hatchingEggsSectionTitlePlayersHatchingEggs": {
+    "description": "Title for hatching eggs section"
+  },
+
+  "hatchingEggsSectionLabelOpen": "Open!",
+  "@hatchingEggsSectionLabelOpen": {
+    "description": "Label for open egg action"
+  },
+
+  "userEnergySectionTitleEnergy": "Energy",
+  "@userEnergySectionTitleEnergy": {
+    "description": "Title for energy section"
+  },
+
+  "missionSectionTitleMissions": "Missions",
+  "@missionSectionTitleMissions": {
+    "description": "Title for missions section"
+  },
+
+  "missionsSectionLabelAvailableMissions": "Available Missions: ",
+  "@missionsSectionLabelAvailableMissions": {
+    "description": "Label for available missions count"
+  },
+
+  "accountScreenLabelTest1": "test 1",
+  "@accountScreenLabelTest1": {
+    "description": "Label for test entry 1"
+  },
+
+  "accountScreenLabelTest2": "test 2",
+  "@accountScreenLabelTest2": {
+    "description": "Label for test entry 2"
+  },
+
+  "accountScreenLabelTest3": "test 3",
+  "@accountScreenLabelTest3": {
+    "description": "Label for test entry 3"
+  },
+
+  "battleResultItemsScreenStateLabelEmberstone": "Emberstone",
+  "@battleResultItemsScreenStateLabelEmberstone": {
+    "description": "Label for emberstone reward"
+  },
+
+  "creatureExpOverviewLabelPlus": "+",
+  "@creatureExpOverviewLabelPlus": {
+    "description": "Label for experience bonus prefix"
+  },
+
+  "loadoutCollectionDetailPanelLabelLevelAbbr": "Lv. ",
+  "@loadoutCollectionDetailPanelLabelLevelAbbr": {
+    "description": "Label for creature level abbreviation"
+  },
+
+  "creatureStatsContainerLabelLevelAbbr": "Lv. ",
+  "@creatureStatsContainerLabelLevelAbbr": {
+    "description": "Label for creature level abbreviation"
+  },
+
+  "battleScreenDescriptionNoCreaturesInLoadout": "No creatures in Loadout!",
+  "@battleScreenDescriptionNoCreaturesInLoadout": {
+    "description": "Description for empty loadout"
+  },
+
+  "creaturesUpdateOverviewLabelExp": "Exp",
+  "@creaturesUpdateOverviewLabelExp": {
+    "description": "Label for experience"
+  },
+
+  "fightingCreatureContainerLabelCombatPowerAbbr": "Cp.",
+  "@fightingCreatureContainerLabelCombatPowerAbbr": {
+    "description": "Label for combat power abbreviation"
+  },
+
+  "battleResultContainerTitleVictory": "Victory!",
+  "@battleResultContainerTitleVictory": {
+    "description": "Title for victory state"
+  },
+
+  "battleResultContainerLabelExp": "Exp: ",
+  "@battleResultContainerLabelExp": {
+    "description": "Label for experience reward"
+  },
+
+  "battleResultContainerTitleRewards": "Rewards",
+  "@battleResultContainerTitleRewards": {
+    "description": "Title for rewards section"
+  },
+
+  "battleResultContainerTitleDefeat": "Defeat",
+  "@battleResultContainerTitleDefeat": {
+    "description": "Title for defeat state"
+  },
+
+  "battleResultContainerDescriptionEncouragement": "Dont worry, you will get it next time!",
+  "@battleResultContainerDescriptionEncouragement": {
+    "description": "Description for defeat encouragement"
+  },
+
+  "midlleContainerLabelCosts": "costs:",
+  "@midlleContainerLabelCosts": {
+    "description": "Label for battle costs"
+  },
+
+  "midlleContainerLabelStamina": "stamina:",
+  "@midlleContainerLabelStamina": {
+    "description": "Label for stamina cost"
+  },
+
+  "midlleContainerLabelPercentSuffix": " %",
+  "@midlleContainerLabelPercentSuffix": {
+    "description": "Label for success rate percent suffix"
+  },
+
+  "itemDetailBsTitle": "Item Detail",
+  "@itemDetailBsTitle": {
+    "description": "Title of bottomsheet Item Detail"
+  },
+
+  "itemActionBtnLabelMap": "Map",
+  "@itemActionBtnLabelMap": {
+    "description": "Label of: Map"
+  },
+
+  "battleEffectDetailBsTitle": "Battle Effect Detail",
+  "@battleEffectDetailBsTitle": {
+    "description": "Title of bottomsheet Battle Effect Detail"
+  },
+
+  "bsTraitExtractAvailableCreature": "Available creatures",
+  "@bsTraitExtractAvailableCreature": {
+    "description": "Label of: bsTraitExtractAvailableCreature"
+  },
+  "bsTraitExtractNoCreatureTrait": "No creatures with this trait",
+  "@bsTraitExtractNoCreatureTrait": {
+    "description": "Label of: bsTraitExtractNoCreatureTrait"
+  },
+  "bsTraitExtractYouWillGet": "You will get",
+  "@bsTraitExtractYouWillGet": {
+    "description": "Label of: bsTraitExtractYouWillGet"
+  }
+
+}

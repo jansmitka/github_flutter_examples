@@ -1,0 +1,926 @@
+{
+  "@@locale": "cs",
+
+  "appTitle": "Fantarise",
+  "@appTitle": {
+    "description": "Název aplikace"
+  },
+
+  "title": "Fantarise",
+  "@title": {
+    "description": "Obecný název aplikace"
+  },
+
+  "or": "nebo",
+  "@or": {
+    "description": "Spojka mezi dvěma možnostmi"
+  },
+
+  "search": "Hledat",
+  "@search": {
+    "description": "Popisek hledání"
+  },
+
+  "errorTitle": "Neočekávaná chyba",
+  "@errorTitle": {
+    "description": "Nadpis chybového dialogu"
+  },
+
+  "successTitle": "Úspěch",
+  "@successTitle": {
+    "description": "Nadpis úspěšné zprávy"
+  },
+
+  "errorDesc": "Došlo k neočekávané chybě",
+  "@errorDesc": {
+    "description": "Popis chyby zobrazený uživateli"
+  },
+
+  "signInScreenTitle": "Vítejte zpět!",
+  "@signInScreenTitle": {
+    "description": "Nadpis přihlašovací obrazovky"
+  },
+
+  "signInScreenDesc": "Přihlaste se a získejte přístup k obsahu vaší lednice!",
+  "@signInScreenDesc": {
+    "description": "Popis přihlašovací obrazovky"
+  },
+
+  "signInScreenEmail": "Zadejte e-mail",
+  "@signInScreenEmail": {
+    "description": "Popisek pole pro e-mail"
+  },
+
+  "signInScreenPassword": "Zadejte heslo",
+  "@signInScreenPassword": {
+    "description": "Popisek pole pro heslo"
+  },
+
+  "signInScreenDontHaveAccount": "Nemáte účet?",
+  "@signInScreenDontHaveAccount": {
+    "description": "Výzva pro uživatele, kteří nemají účet"
+  },
+
+  "signInScreenSignUp": "Vytvořit účet",
+  "@signInScreenSignUp": {
+    "description": "Tlačítko pro registraci"
+  },
+
+  "signInScreenForgotPassword": "Zapomněli jste heslo?",
+  "@signInScreenForgotPassword": {
+    "description": "Odkaz pro obnovu hesla"
+  },
+
+  "signInScreenRecoverPassword": "Obnovit heslo",
+  "@signInScreenRecoverPassword": {
+    "description": "Tlačítko pro začátek obnovy hesla"
+  },
+
+  "signInScreenSignIn": "Přihlásit se",
+  "@signInScreenSignIn": {
+    "description": "Tlačítko pro přihlášení"
+  },
+
+  "signInScreenSignInGoogle": "Přihlásit se přes Google",
+  "@signInScreenSignInGoogle": {
+    "description": "Tlačítko pro přihlášení pomocí Google"
+  },
+
+  "signInScreenErrorValidEmail": "Zadejte platnou e-mailovou adresu",
+  "@signInScreenErrorValidEmail": {
+    "description": "Chybný formát emailu při přihlášení"
+  },
+
+  "signUpScreenTitle": "Ahoj!",
+  "@signUpScreenTitle": {
+    "description": "Nadpis registrační obrazovky"
+  },
+
+  "signUpScreenDesc": "Vytvořte si účet a spojte svou lednici s rodinou či přáteli!",
+  "@signUpScreenDesc": {
+    "description": "Popis registrační obrazovky"
+  },
+
+  "signUpScreenEmail": "Zadejte e-mail",
+  "@signUpScreenEmail": {
+    "description": "Popisek pole e-mailu při registraci"
+  },
+
+  "signUpScreenPassword": "Vytvořte heslo",
+  "@signUpScreenPassword": {
+    "description": "Popisek pole pro heslo při registraci"
+  },
+
+  "signUpScreenPasswordRetype": "Zopakujte heslo",
+  "@signUpScreenPasswordRetype": {
+    "description": "Popisek pole pro potvrzení hesla"
+  },
+
+  "signUpScreenTos": "Podmínky služby",
+  "@signUpScreenTos": {
+    "description": "Odkaz na podmínky služby"
+  },
+
+  "signUpScreenPrivacyPolicy": "Zásady ochrany osobních údajů",
+  "@signUpScreenPrivacyPolicy": {
+    "description": "Odkaz na zásady ochrany osobních údajů"
+  },
+
+  "signUpScreenAgree": "Souhlasím s ",
+  "@signUpScreenAgree": {
+    "description": "Část textu o souhlasu s podmínkami"
+  },
+
+  "signUpScreenAnd": "a ",
+  "@signUpScreenAnd": {
+    "description": "Spojka mezi TOS a Privacy Policy"
+  },
+
+  "signUpScreenSignUp": "Vytvořit účet",
+  "@signUpScreenSignUp": {
+    "description": "Hlavní registrační tlačítko"
+  },
+
+  "signUpScreenSignUpGoogle": "Registrovat se přes Google",
+  "@signUpScreenSignUpGoogle": {
+    "description": "Registrace pomocí Google"
+  },
+
+  "signUpScreenHaveAccount": "Máte už účet?",
+  "@signUpScreenHaveAccount": {
+    "description": "Výzva pro přechod na přihlášení"
+  },
+
+  "signUpScreenSignIn": "Přihlásit se",
+  "@signUpScreenSignIn": {
+    "description": "Tlačítko k přihlášení"
+  },
+
+  "signUpScreenErrorValidEmail": "Zadejte platný e-mail",
+  "@signUpScreenErrorValidEmail": {
+    "description": "Chybný formát e-mailu při registraci"
+  },
+
+  "signUpScreenErrorNoEmail": "Zadejte e-mail",
+  "@signUpScreenErrorNoEmail": {
+    "description": "Pole e-mail prázdné"
+  },
+
+  "signUpScreenErrorNoPassword": "Zadejte heslo",
+  "@signUpScreenErrorNoPassword": {
+    "description": "Pole heslo prázdné"
+  },
+
+  "signUpScreenErrorNoRetype": "Zopakujte heslo",
+  "@signUpScreenErrorNoRetype": {
+    "description": "Pole potvrzení hesla prázdné"
+  },
+
+  "signUpScreenErrorInvalidPassword": "Heslo nesplňuje požadavky",
+  "@signUpScreenErrorInvalidPassword": {
+    "description": "Slabé nebo neplatné heslo"
+  },
+
+  "signUpScreenErrorPasswordNotMatch": "Hesla se neshodují",
+  "@signUpScreenErrorPasswordNotMatch": {
+    "description": "Hesla nejsou stejná"
+  },
+
+  "signUpScreen8Chars": "Alespoň 8 znaků",
+  "@signUpScreen8Chars": {
+    "description": "Požadavek: Minimální délka hesla"
+  },
+
+  "signUpScreenCapitalLetter": "Alespoň jedno velké písmeno",
+  "@signUpScreenCapitalLetter": {
+    "description": "Požadavek: Velké písmeno"
+  },
+
+  "signUpScreenNumber": "Alespoň jedno číslo",
+  "@signUpScreenNumber": {
+    "description": "Požadavek: Číslice"
+  },
+
+  "recoverScreenTitle": "Obnovit heslo",
+  "@recoverScreenTitle": {
+    "description": "Nadpis obnovy hesla"
+  },
+
+  "recoverScreenDesc": "Pošleme vám odkaz pro resetování hesla.",
+  "@recoverScreenDesc": {
+    "description": "Popis obnovy hesla"
+  },
+
+  "recoverScreenEmail": "Zadejte e-mail",
+  "@recoverScreenEmail": {
+    "description": "Pole e-mailu pro obnovu hesla"
+  },
+
+  "recoverScreenContinue": "Obnovit",
+  "@recoverScreenContinue": {
+    "description": "Tlačítko obnovy hesla"
+  },
+
+  "recoverScreenSuccess": "Úspěch",
+  "@recoverScreenSuccess": {
+    "description": "Titulek úspěšné obnovy"
+  },
+
+  "recoverScreenSuccessDesc": "Odeslali jsme odkaz pro obnovení hesla!",
+  "@recoverScreenSuccessDesc": {
+    "description": "Popis úspěšné obnovy hesla"
+  },
+
+  "userInfoScreenTitle": "Skoro hotovo!",
+  "@userInfoScreenTitle": {
+    "description": "Nadpis obrazovky doplnění údajů"
+  },
+
+  "userInfoScreenDesc": "Dokončete registraci výběrem profilového obrázku a zadáním údajů.",
+  "@userInfoScreenDesc": {
+    "description": "Popis obrazovky doplnění údajů"
+  },
+
+  "userInfoScreenChoose": "Vybrat",
+  "@userInfoScreenChoose": {
+    "description": "Tlačítko pro výběr obrázku"
+  },
+
+  "userInfoScreenFirstname": "Jméno",
+  "@userInfoScreenFirstname": {
+    "description": "Pole pro jméno"
+  },
+
+  "userInfoScreenLastname": "Příjmení",
+  "@userInfoScreenLastname": {
+    "description": "Pole pro příjmení"
+  },
+
+  "userInfoScreenErrorNoFirstname": "Zadejte jméno",
+  "@userInfoScreenErrorNoFirstname": {
+    "description": "Chybějící jméno"
+  },
+
+  "userInfoScreenErrorNoLastname": "Zadejte příjmení",
+  "@userInfoScreenErrorNoLastname": {
+    "description": "Chybějící příjmení"
+  },
+
+  "userInfoScreenContinue": "Pokračovat",
+  "@userInfoScreenContinue": {
+    "description": "Tlačítko pokračovat"
+  },
+
+  "mainScreenHomeScreen": "Domů",
+  "@mainScreenHomeScreen": {
+    "description": "Navigace: Domů"
+  },
+
+  "mainScreenLoadoutScreen": "Výbava",
+  "@mainScreenLoadoutScreen": {
+    "description": "Navigace: Výbava"
+  },
+
+  "mainScreenInventoryScreen": "Inventář",
+  "@mainScreenInventoryScreen": {
+    "description": "Navigace: Inventář"
+  },
+
+  "mainScreenMarketScreen": "Trh",
+  "@mainScreenMarketScreen": {
+    "description": "Navigace: Trh"
+  },
+
+  "mainScreenProfileScreen": "Profil",
+  "@mainScreenProfileScreen": {
+    "description": "Navigace: Profil"
+  },
+
+  "homeScreenTopBarChestNow": "teď",
+  "@homeScreenTopBarChestNow": {
+    "description": "Označení, že je truhla připravena nyní"
+  },
+
+  "inventoryScreenTitle": "Inventář",
+  "@inventoryScreenTitle": {
+    "description": "Nadpis inventáře"
+  },
+
+  "inventoryScreenSortTitle": "Změnit řazení inventáře",
+  "@inventoryScreenSortTitle": {
+    "description": "Titulek výběru řazení inventáře"
+  },
+
+  "inventoryScreenItemActionBtnOpen": "Otevřít",
+  "@inventoryScreenItemActionBtnOpen": {
+    "description": "Tlačítko pro otevření předmětu"
+  },
+
+  "openChestScreenTitle": "Otevřít truhlu",
+  "@openChestScreenTitle": {
+    "description": "Nadpis obrazovky otevření truhly"
+  },
+
+  "openChestScreenError": "Truhla nebyla nalezena",
+  "@openChestScreenError": {
+    "description": "Chyba: truhla neexistuje"
+  },
+
+  "openChestScreenActionBtnOpen": "Otevřít",
+  "@openChestScreenActionBtnOpen": {
+    "description": "Tlačítko otevřít truhlu"
+  },
+
+  "openChestScreenActionBtnOpenAnother": "Otevřít další",
+  "@openChestScreenActionBtnOpenAnother": {
+    "description": "Tlačítko otevřít další truhlu"
+  },
+
+  "openChestScreenActionBtnOpenMultiple": "Otevřít vše ({amount})",
+  "@openChestScreenActionBtnOpenMultiple": {
+    "description": "Tlačítko otevřít více truhel najednou",
+    "placeholders": {
+      "amount": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+
+  "openChestScreenActionBtnBack": "Zpět",
+  "@openChestScreenActionBtnBack": {
+    "description": "Tlačítko zpět z obrazovky truhly"
+  },
+
+  "missionNameLanternErrand": "Zakázka s lampou",
+  "missionNameVillageWatch": "Vesnická hlídka",
+  "missionNameHerbGathering": "Sbírání bylin",
+  "missionNameCreekPatrol": "Hlídka potoka",
+  "missionNameLooseHorses": "Splašení koně",
+  "missionNameBrokenCart": "Rozbitý vůz",
+  "missionNameQuietEscort": "Tichý doprovod",
+  "missionNameMissingTools": "Chybějící nářadí",
+  "missionNameCreakyBridge": "Vrzající most",
+  "missionNameLanternDelivery": "Doručení lampy",
+  "missionNameMarketPatrol": "Tržní hlídka",
+  "missionNameFallenBranches": "Spadlé větve",
+  "missionNameWanderingDog": "Ztracený pes",
+  "missionNameRainyRoad": "Deštivá cesta",
+  "missionNameCandleRun": "Svíčkový běh",
+  "missionNameDustyLedger": "Zaprášená kniha",
+  "missionNameLostScarf": "Ztracený šátek",
+  "missionNameFadedMap": "Vyšisovaná mapa",
+  "missionNameWaywardMail": "Zatoulaná pošta",
+  "missionNameEveningSweep": "Večerní úklid",
+
+  "missionNameSapphireTrail": "Safírová stezka",
+  "missionNameEmberEscort": "Žhavý doprovod",
+  "missionNameStormRunner": "Bouřný běžec",
+  "missionNameHiddenCache": "Skrytá skrýš",
+  "missionNameFrostfirePath": "Mrazoplamenná stezka",
+  "missionNameMoonlitHunt": "Měsíční lov",
+  "missionNameGleamingRelic": "Zářící relikvie",
+  "missionNameWhisperingVale": "Šeptající úval",
+  "missionNameStarOrchard": "Hvězdný sad",
+  "missionNameSkywardRelay": "Nebeská štafeta",
+  "missionNameAmberCourier": "Jantarový kurýr",
+  "missionNameRiverbladeErrand": "Říční čepel",
+  "missionNameSilverDrums": "Stříbrné bubny",
+  "missionNameTwilightRelay": "Šerá štafeta",
+  "missionNameGlimmeringDrift": "Třpytivý závěj",
+  "missionNameAzureOutpost": "Azurová základna",
+  "missionNameWildheartEscort": "Divokosrdý doprovod",
+  "missionNameCrystalGrove": "Křišťálový háj",
+  "missionNameFalconRelay": "Sokolí štafeta",
+  "missionNameThornLantern": "Trnová lucerna",
+
+  "missionNameDragonwakePatrol": "Hlídka dračího probuzení",
+  "missionNameArcaneSiege": "Arkaní obléhání",
+  "missionNameObsidianWhisper": "Obsidiánový šepot",
+  "missionNameThunderCitadel": "Hromová citadela",
+  "missionNameEmberCrownRun": "Běh žhavé koruny",
+  "missionNameRadiantVanguard": "Zářící předvoj",
+  "missionNameEclipseCaravan": "Karavana zatmění",
+  "missionNameStarlitDescent": "Hvězdné sestoupení",
+  "missionNameTempestAccord": "Bouřný pakt",
+  "missionNamePhantomBastion": "Přízračná bašta",
+  "missionNameWyrmBounty": "Odměna za wyrma",
+  "missionNameMoonforgeMarch": "Pochod Měsíční kovárny",
+  "missionNameRiftbornRescue": "Záchrana z trhliny",
+  "missionNameCelestialRelay": "Nebeská štafeta",
+  "missionNameVeilbreakerRaid": "Úder prolomovače závoje",
+  "missionNameIronAurora": "Železná polární záře",
+  "missionNameRunicVanguard": "Runový předvoj",
+  "missionNameHowlingSummit": "Výjící vrchol",
+  "missionNameCrownedTempest": "Korunovaná bouře",
+  "missionNameShatteredOath": "Zlomená přísaha",
+
+  "missionNameCrownOfEmbers": "Koruna žhavých uhlíků",
+  "missionNamePhoenixVanguard": "Fénixův předvoj",
+  "missionNameSunforgedCovenant": "Sluncem kovaný pakt",
+  "missionNameLeviathanWake": "Stopa leviathana",
+  "missionNameRoyalSkyfall": "Královský pád nebe",
+  "missionNameDragonstarTreaty": "Smlouva dračí hvězdy",
+  "missionNameTitanfallMarch": "Titánský pochod",
+  "missionNameKinglessThrone": "Bezkrálovský trůn",
+  "missionNameStormkingRite": "Obřad krále bouří",
+  "missionNameAegisAscension": "Vzestup Aegidy",
+  "missionNameGoldenCataclysm": "Zlatý kataklyzmus",
+  "missionNameSovereignHunt": "Panovnický lov",
+  "missionNameRadiantDominion": "Zářící panství",
+  "missionNameThunderspirePact": "Pakt Hromové věže",
+  "missionNameMonarchGambit": "Panovníkův gambit",
+  "missionNameEternalBulwark": "Věčná hradba",
+  "missionNameLuminousCrusade": "Zářící křížová výprava",
+  "missionNameDawnforgedCharge": "Útok kovaný úsvitem",
+  "missionNameWarcryEternal": "Věčný válečný křik",
+  "missionNameSkybreakerLegacy": "Odkaz lámače nebe",
+
+  "missionNameVoidheartOath": "Přísaha srdce prázdna",
+  "missionNameStarfallOracle": "Věštec padajících hvězd",
+  "missionNameWorldsongEcho": "Ozvěna písně světa",
+  "missionNameCelestineRequiem": "Nebeský rekviem",
+  "missionNamePrimordialRoar": "Prvotní řev",
+  "missionNameSeraphimDescent": "Sestup serafů",
+  "missionNameEmpyreanHunt": "Empyrejský lov",
+  "missionNameRealityFracture": "Zlomení reality",
+  "missionNameInfiniteBloom": "Nekonečný květ",
+  "missionNameAstralSovereign": "Astrální vladař",
+  "missionNameElderSigil": "Prastarý znak",
+  "missionNameNetherCrown": "Koruna podsvětí",
+  "missionNameChronoBloom": "Časový květ",
+  "missionNameDawnOfTitans": "Úsvit titánů",
+  "missionNameEtherforgePilgrimage": "Pouť éterkovárny",
+  "missionNameCosmicLeviathan": "Kosmický leviathan",
+  "missionNameSpiralDawn": "Spirálový úsvit",
+  "missionNameDreamingNexus": "Snivý nexus",
+  "missionNameEternumTide": "Příliv věčnosti",
+  "missionNameAncestorCall": "Volání předků",
+
+  "missionNameQuietApocalypse": "Tichá apokalypsa",
+  "missionNameBlackVault": "Černý trezor",
+  "missionNameForbiddenAsterism": "Zakázané souhvězdí",
+  "missionNameHiddenSixthSun": "Skryté šesté slunce",
+  "missionNameRedactedProphecy": "Zcenzurované proroctví",
+  "missionNameSilentEclipse": "Tiché zatmění",
+  "missionNameCipherChoir": "Šifrový sbor",
+  "missionNameVaultOfNone": "Trezor nikoho",
+  "missionNameNullCrown": "Nulová koruna",
+  "missionNameGhostAlgorithm": "Přízračný algoritmus",
+  "missionNameLastArchive": "Poslední archiv",
+  "missionNameParadoxGarden": "Zahrada paradoxů",
+  "missionNameShroudedKeystone": "Zahalený klíčový kámen",
+  "missionNameEmptyThrone": "Prázdný trůn",
+  "missionNameSecretChord": "Tajný akord",
+  "missionNameWhisperedZero": "Zašeptaná nula",
+  "missionNameObscuraPact": "Obscurní pakt",
+  "missionNameUnknownVector": "Neznámý vektor",
+  "missionNamePaleLattice": "Bledá mříž",
+  "missionNameVeiledGenesis": "Zahalená geneze",
+
+  "missionObjScoutPerimeter": "Prozkoumat okolí",
+  "missionObjRetrieveSupplies": "Získat zásoby",
+  "missionObjCalmBeast": "Uklidnit tvora",
+  "missionObjEscortCaravan": "Doprovodit karavanu",
+  "missionObjRecoverRelic": "Získat relikvii",
+  "missionObjRepairDefenses": "Opravit obranu",
+  "missionObjDeliverMessage": "Doručit zprávu",
+  "missionObjCleanseShrine": "Očistit svatyni",
+  "missionObjExtinguishFires": "Uhasit požáry",
+  "missionObjGatherHerbs": "Nasbírat vzácné byliny",
+  "missionObjInvestigateRuins": "Prozkoumat ruiny",
+  "missionObjSecurePassage": "Zajistit průchod",
+  "missionObjRescueSurvivor": "Zachránit přeživšího",
+  "missionObjTrackFootprints": "Sledovat stopy",
+  "missionObjDefuseTrap": "Zneškodnit past",
+  "missionObjReinforceGate": "Zesílit bránu",
+  "missionObjSilenceLookout": "Ztišit hlídku",
+  "missionObjSabotageForge": "Sabotovat kovárnu",
+  "missionObjSealRift": "Uzavřít trhlinu",
+  "missionObjMapCaverns": "Zmapovat jeskyně",
+  "missionObjHarvestCrystals": "Vytěžit krystaly",
+  "missionObjStabilizeWard": "Stabilizovat bariéru",
+  "missionObjRallyVillagers": "Svolat vesničany",
+  "missionObjHuntAlpha": "Ulovit alfa tvora",
+  "missionObjCaptureOutlaw": "Dopadnout psance",
+  "missionObjGuardRitual": "Střežit rituál",
+  "missionObjPurgeCorruption": "Vypudit zkaženost",
+  "missionObjCollectSpecimens": "Sesbírat vzorky",
+  "missionObjNegotiateTruce": "Vyjednat příměří",
+  "missionObjTestPrototype": "Otestovat prototyp",
+  "missionObjFortifyWalls": "Zpevnit hradby",
+  "missionObjSetAmbush": "Připravit přepadení",
+  "missionObjBrewRemedy": "Uvařit léčivo",
+  "missionObjTrainMilitia": "Vyškolit milici",
+  "missionObjDispelHex": "Zlomit kletbu",
+  "missionObjDecodeRunes": "Rozluštit runy",
+  "missionObjCleanseWell": "Očistit studnu",
+  "missionObjProtectArtifact": "Ochraňovat artefakt",
+  "missionObjChaseSmugglers": "Pronásledovat pašeráky",
+  "missionObjBindSpirit": "Spoutat ducha",
+  "missionObjShieldConvoy": "Krýt konvoj",
+  "missionObjPatrolRamparts": "Hlídka na hradbách",
+  "missionObjSilenceBells": "Ztišit zvony",
+  "missionObjCageBeasts": "Odchytit bestie",
+  "missionObjEscortScholars": "Doprovodit učence",
+  "missionObjClearDebris": "Odklidit trosky",
+  "missionObjRetrieveBlueprints": "Získat plány",
+  "missionObjChartStorm": "Zmapovat bouři",
+  "missionObjAnchorLeyline": "Upevnit ley-linii",
+  "missionObjSalvageCargo": "Zachránit náklad",
+  "missionObjSecureSummit": "Zajistit vrchol",
+  "missionObjPurgeSpores": "Zahubit spory",
+  "missionObjHuntShadows": "Lovit stíny",
+  "missionObjBolsterMorale": "Pozvednout morálku",
+  "missionObjRechargeWards": "Dobít bariéry",
+  "missionObjDismantleTotems": "Rozebrat totemy",
+  "missionObjEscortRefugees": "Doprovodit uprchlíky",
+  "missionObjScoutSky": "Prozkoumat oblohu",
+  "missionObjPlugFissure": "Utěsnit puklinu",
+  "missionObjDismantleBeacon": "Zničit maják",
+  "missionObjRebuildShrine": "Obnovit svatyni",
+  "missionObjCalmCrowd": "Uklidnit dav",
+  "missionObjMarkTargets": "Označit cíle",
+  "missionObjCollectEssence": "Sesbírat esenci",
+  "missionObjQuenchForges": "Uhasit výhně",
+  "missionObjFortifyCamp": "Zpevnit tábor",
+  "missionObjTraceLeylines": "Zmapovat ley-linie",
+  "missionObjCalibrateRunes": "Kalibrovat runy",
+  "missionObjGuardArchives": "Střežit archivy",
+  "missionObjDocumentFindings": "Zdokumentovat nálezy",
+  "missionObjCraftFocus": "Vyrobit fokus",
+  "missionObjRefineOre": "Rafinovat rudu",
+  "missionObjStealPlans": "Ukrást plány",
+  "missionObjPlantDecoys": "Rozmístit návnady",
+
+  "itemEffectsDescriberLabelDuration": "Duration",
+  "@itemEffectsDescriberLabelDuration": {
+    "description": "Label for item effect duration"
+  },
+
+  "itemEffectsDescriberTitleEquipmentStats": "Equiupment Stats",
+  "@itemEffectsDescriberTitleEquipmentStats": {
+    "description": "Title for item effect stats section"
+  },
+
+  "creatureDetailedContainerLabelLevelAbbr": "Lv.",
+  "@creatureDetailedContainerLabelLevelAbbr": {
+    "description": "Label for creature level abbreviation"
+  },
+
+  "animatedExpBarLabelPlus": "+ ",
+  "@animatedExpBarLabelPlus": {
+    "description": "Label for exp bar bonus prefix"
+  },
+
+  "animatedExpBarLabelLevelSuffix": " Lv.",
+  "@animatedExpBarLabelLevelSuffix": {
+    "description": "Label for exp bar level suffix"
+  },
+
+  "craftingDetailScreenTitleItemsNeeded": "Items needed",
+  "@craftingDetailScreenTitleItemsNeeded": {
+    "description": "Title for required items section"
+  },
+
+  "craftingDetailScreenLabelSuccessChance": "Success Chance",
+  "@craftingDetailScreenLabelSuccessChance": {
+    "description": "Label for success chance"
+  },
+
+  "craftingScreenDescriptionNoBlueprints": "no blueprints learned yet",
+  "@craftingScreenDescriptionNoBlueprints": {
+    "description": "Description for empty blueprints state"
+  },
+
+  "openEggScreenLabelPlus": "+",
+  "@openEggScreenLabelPlus": {
+    "description": "Label for active enhancer bonus prefix"
+  },
+
+  "itemActionBtnsDescriptionAlreadyLearnedBlueprint": "You already learned this blueprint",
+  "@itemActionBtnsDescriptionAlreadyLearnedBlueprint": {
+    "description": "Description for already learned blueprint"
+  },
+
+  "itemActionBtnsDescriptionNoAvailableEggs": "No available eggs",
+  "@itemActionBtnsDescriptionNoAvailableEggs": {
+    "description": "Description for no available eggs"
+  },
+
+  "edgeDetailContainerLabelLocked": "Locked",
+  "@edgeDetailContainerLabelLocked": {
+    "description": "Label for locked edge state"
+  },
+
+  "nodeDetailContainerDescriptionCurrentlyTraveling": "Currently Traveling",
+  "@nodeDetailContainerDescriptionCurrentlyTraveling": {
+    "description": "Description for traveling state"
+  },
+
+  "travelingContainerLabelArrivesIn": "Arrives in",
+  "@travelingContainerLabelArrivesIn": {
+    "description": "Label for arrival time"
+  },
+
+  "userMapDetailContainerLabelSpeed": "Speed",
+  "@userMapDetailContainerLabelSpeed": {
+    "description": "Label for speed in map detail"
+  },
+
+  "userMapDetailContainerLabelLoadout": "Loadout",
+  "@userMapDetailContainerLabelLoadout": {
+    "description": "Label for loadout in map detail"
+  },
+
+  "collectionCreatureDetailLabelLevelAbbr": "Lv. ",
+  "@collectionCreatureDetailLabelLevelAbbr": {
+    "description": "Label for creature level abbreviation"
+  },
+
+  "creatureExpBarLabelSeparator": " / ",
+  "@creatureExpBarLabelSeparator": {
+    "description": "Label for experience separator"
+  },
+
+  "progressiveBattleScreenLabelCosts": "costs:",
+  "@progressiveBattleScreenLabelCosts": {
+    "description": "Label for battle costs"
+  },
+
+  "progressiveBattleScreenLabelStamina": "stamina:",
+  "@progressiveBattleScreenLabelStamina": {
+    "description": "Label for stamina cost"
+  },
+
+  "battleOverviewContainerLabelLevel": "Level",
+  "@battleOverviewContainerLabelLevel": {
+    "description": "Label for battle level"
+  },
+
+  "battleOverviewContainerLabelCombatPowerAbbr": "Cp.",
+  "@battleOverviewContainerLabelCombatPowerAbbr": {
+    "description": "Label for combat power abbreviation"
+  },
+
+  "battleOverviewContainerTitleRewards": "Rewards",
+  "@battleOverviewContainerTitleRewards": {
+    "description": "Title for rewards section"
+  },
+
+  "battleOverviewContainerLabelExp": "Exp: ",
+  "@battleOverviewContainerLabelExp": {
+    "description": "Label for experience reward"
+  },
+
+  "battleOverviewContainerDescriptionAlsoGet": "You will also get:",
+  "@battleOverviewContainerDescriptionAlsoGet": {
+    "description": "Description for additional rewards"
+  },
+
+  "questDetailScreenDescriptionInvestigated": "You have investigated this quest",
+  "@questDetailScreenDescriptionInvestigated": {
+    "description": "Description for investigated quest"
+  },
+
+  "questDetailScreenDescriptionInvestigating": "You are currently investigating this quest",
+  "@questDetailScreenDescriptionInvestigating": {
+    "description": "Description for ongoing quest"
+  },
+
+  "questDetailScreenTitleObjectives": "Objectives",
+  "@questDetailScreenTitleObjectives": {
+    "description": "Title for objectives section"
+  },
+
+  "questDetailScreenLabelExperience": "Experience",
+  "@questDetailScreenLabelExperience": {
+    "description": "Label for quest experience reward"
+  },
+
+  "questDetailScreenLabelEmberstone": "Emberstone",
+  "@questDetailScreenLabelEmberstone": {
+    "description": "Label for quest emberstone reward"
+  },
+
+  "questDetailScreenDescriptionAlsoGet": "You will also get!",
+  "@questDetailScreenDescriptionAlsoGet": {
+    "description": "Description for additional quest rewards"
+  },
+
+  "userLoadoutSectionLabelCombatPowerAbbr": "Cp.",
+  "@userLoadoutSectionLabelCombatPowerAbbr": {
+    "description": "Label for loadout combat power abbreviation"
+  },
+
+  "missionObjectiveContainerLabelCombatPowerAbbr": "Cp. ",
+  "@missionObjectiveContainerLabelCombatPowerAbbr": {
+    "description": "Label for objective combat power abbreviation"
+  },
+
+  "questResultMiddleContainerLabelPercentSuffix": " %",
+  "@questResultMiddleContainerLabelPercentSuffix": {
+    "description": "Label for success rate percent suffix"
+  },
+
+  "questContainerLabelCombatPowerAbbr": "Cp.",
+  "@questContainerLabelCombatPowerAbbr": {
+    "description": "Label for quest combat power abbreviation"
+  },
+
+  "questInfoContainerLabelDuration": "Duration",
+  "@questInfoContainerLabelDuration": {
+    "description": "Label for quest duration"
+  },
+
+  "questInfoContainerLabelStamina": "Stamina",
+  "@questInfoContainerLabelStamina": {
+    "description": "Label for quest stamina"
+  },
+
+  "questInfoContainerLabelValidFor": "Valid for",
+  "@questInfoContainerLabelValidFor": {
+    "description": "Label for quest validity duration"
+  },
+
+  "questInfoContainerLabelCombatPowerAbbr": "Cp",
+  "@questInfoContainerLabelCombatPowerAbbr": {
+    "description": "Label for quest combat power abbreviation"
+  },
+
+  "activeEnhancersContainerLabelPlus": "+",
+  "@activeEnhancersContainerLabelPlus": {
+    "description": "Label for active enhancer bonus prefix"
+  },
+
+  "creatureStylesBsLabelBoostPercent": "5 %",
+  "@creatureStylesBsLabelBoostPercent": {
+    "description": "Label for creature styles boost percent"
+  },
+
+  "traitDetailBsLabelAppliesTo": "applies to",
+  "@traitDetailBsLabelAppliesTo": {
+    "description": "Label for trait scope"
+  },
+
+  "loadoutStatsBsLabelPlus": "+",
+  "@loadoutStatsBsLabelPlus": {
+    "description": "Label for loadout stat bonus prefix"
+  },
+
+  "loadoutStatsBsLabelCombatPowerAbbr": "Cp.",
+  "@loadoutStatsBsLabelCombatPowerAbbr": {
+    "description": "Label for loadout combat power abbreviation"
+  },
+
+  "selectLoadoutBsTitleRenameLoadout": "Rename loadout",
+  "@selectLoadoutBsTitleRenameLoadout": {
+    "description": "Title for rename loadout dialog"
+  },
+
+  "selectLoadoutBsLabelSave": "Save",
+  "@selectLoadoutBsLabelSave": {
+    "description": "Label for save action"
+  },
+
+  "selectLoadoutBsLabelCombatPowerAbbr": "Cp.",
+  "@selectLoadoutBsLabelCombatPowerAbbr": {
+    "description": "Label for loadout combat power abbreviation"
+  },
+
+  "selectLoadoutBsLabelLocked": "Locked",
+  "@selectLoadoutBsLabelLocked": {
+    "description": "Label for locked loadout slot"
+  },
+
+  "selectLoadoutBsDescriptionBuyAdditionalSlot": "Buy additional Loadout slot:",
+  "@selectLoadoutBsDescriptionBuyAdditionalSlot": {
+    "description": "Description for buying an additional loadout slot"
+  },
+
+  "homeScreenTitleActiveTraits": "Active Traits",
+  "@homeScreenTitleActiveTraits": {
+    "description": "Title for active traits section"
+  },
+
+  "homeScreenDescriptionNoActiveTraits": "No active traits",
+  "@homeScreenDescriptionNoActiveTraits": {
+    "description": "Description for no active traits"
+  },
+
+  "hatchingEggsSectionTitlePlayersHatchingEggs": "Player's hatching eggs",
+  "@hatchingEggsSectionTitlePlayersHatchingEggs": {
+    "description": "Title for hatching eggs section"
+  },
+
+  "hatchingEggsSectionLabelOpen": "Open!",
+  "@hatchingEggsSectionLabelOpen": {
+    "description": "Label for open egg action"
+  },
+
+  "userEnergySectionTitleEnergy": "Energy",
+  "@userEnergySectionTitleEnergy": {
+    "description": "Title for energy section"
+  },
+
+  "questsSectionTitleQuests": "Quests",
+  "@questsSectionTitleQuests": {
+    "description": "Title for quests section"
+  },
+
+  "questsSectionLabelAvailableQuests": "Available Quests: ",
+  "@questsSectionLabelAvailableQuests": {
+    "description": "Label for available quests count"
+  },
+
+  "accountScreenLabelTest1": "test 1",
+  "@accountScreenLabelTest1": {
+    "description": "Label for test entry 1"
+  },
+
+  "accountScreenLabelTest2": "test 2",
+  "@accountScreenLabelTest2": {
+    "description": "Label for test entry 2"
+  },
+
+  "accountScreenLabelTest3": "test 3",
+  "@accountScreenLabelTest3": {
+    "description": "Label for test entry 3"
+  },
+
+  "battleResultItemsScreenStateLabelEmberstone": "Emberstone",
+  "@battleResultItemsScreenStateLabelEmberstone": {
+    "description": "Label for emberstone reward"
+  },
+
+  "creatureExpOverviewLabelPlus": "+",
+  "@creatureExpOverviewLabelPlus": {
+    "description": "Label for experience bonus prefix"
+  },
+
+  "loadoutCollectionDetailPanelLabelLevelAbbr": "Lv. ",
+  "@loadoutCollectionDetailPanelLabelLevelAbbr": {
+    "description": "Label for creature level abbreviation"
+  },
+
+  "creatureStatsContainerLabelLevelAbbr": "Lv. ",
+  "@creatureStatsContainerLabelLevelAbbr": {
+    "description": "Label for creature level abbreviation"
+  },
+
+  "battleScreenDescriptionNoCreaturesInLoadout": "No creatures in Loadout!",
+  "@battleScreenDescriptionNoCreaturesInLoadout": {
+    "description": "Description for empty loadout"
+  },
+
+  "creaturesUpdateOverviewLabelExp": "Exp",
+  "@creaturesUpdateOverviewLabelExp": {
+    "description": "Label for experience"
+  },
+
+  "fightingCreatureContainerLabelCombatPowerAbbr": "Cp.",
+  "@fightingCreatureContainerLabelCombatPowerAbbr": {
+    "description": "Label for combat power abbreviation"
+  },
+
+  "battleResultContainerTitleVictory": "Victory!",
+  "@battleResultContainerTitleVictory": {
+    "description": "Title for victory state"
+  },
+
+  "battleResultContainerLabelExp": "Exp: ",
+  "@battleResultContainerLabelExp": {
+    "description": "Label for experience reward"
+  },
+
+  "battleResultContainerTitleRewards": "Rewards",
+  "@battleResultContainerTitleRewards": {
+    "description": "Title for rewards section"
+  },
+
+  "battleResultContainerTitleDefeat": "Defeat",
+  "@battleResultContainerTitleDefeat": {
+    "description": "Title for defeat state"
+  },
+
+  "battleResultContainerDescriptionEncouragement": "Dont worry, you will get it next time!",
+  "@battleResultContainerDescriptionEncouragement": {
+    "description": "Description for defeat encouragement"
+  },
+
+  "midlleContainerLabelCosts": "costs:",
+  "@midlleContainerLabelCosts": {
+    "description": "Label for battle costs"
+  },
+
+  "midlleContainerLabelStamina": "stamina:",
+  "@midlleContainerLabelStamina": {
+    "description": "Label for stamina cost"
+  },
+
+  "midlleContainerLabelPercentSuffix": " %",
+  "@midlleContainerLabelPercentSuffix": {
+    "description": "Label for success rate percent suffix"
+  }
+
+}
